@@ -1,1 +1,20 @@
-{"name":"JARVIS Personal AI","short_name":"JARVIS","start_url":"./index.html","display":"standalone","background_color":"#030914","theme_color":"#061329","icons":[]}
+{
+  "name": "JARVIS AI",
+  "short_name": "JARVIS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#020b18",
+  "theme_color": "#00aaff",
+  "icons": [
+    {
+      "src": "jarvis-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "jarvis-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
