@@ -1,10 +1,15 @@
 {
+  "id": "./",
   "name": "JARVIS AI",
   "short_name": "JARVIS",
+  "description": "Your personal futuristic AI assistant.",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#020b18",
   "theme_color": "#00aaff",
+  "screenshots": [],
   "icons": [
     {
       "src": "icon-192.png",
