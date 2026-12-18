@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#061329"><link rel="manifest" href="manifest.json">
+<title>JARVIS</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<header><div class="brand"><span class="dot"></span> STARK INDUSTRIES <small>PERSONAL AI</small></div><div id="clock">--:--</div></header>
+<main>
+<section class="hero">
+<div class="eyebrow">JUST A RATHER VERY INTELLIGENT SYSTEM</div>
+<div class="core"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="arc">J</div></div>
+<h1>J.A.R.V.I.S.</h1><p id="status">SISTEMA ONLINE · IN ATTESA</p>
+</section>
+<section class="panel">
+<div class="panel-title">ASSISTENTE</div>
+<div id="chat" class="chat"><p class="bot">Buonasera. Sono JARVIS. Come posso assisterla?</p></div>
+<div class="controls"><input id="prompt" placeholder="Chiedi qualcosa a JARVIS…" autocomplete="off"><button id="send">INVIA</button><button id="mic" title="Parla">🎙</button></div>
+<div class="hint">La modalità vocale usa le funzioni disponibili nel browser.</div>
+</section>
+<section class="grid">
+<article class="tile"><span class="label">BATTERIA</span><strong id="battery">Non disponibile</strong><small>Livello dispositivo</small></article>
+<article class="tile"><span class="label">MEMORIA WEB</span><strong id="storage">—</strong><small>Quota stimata del browser</small></article>
+<article class="tile"><span class="label">DISPOSITIVO</span><strong id="device">Android / Browser</strong><small>Informazioni limitate</small></article>
+<article class="tile"><span class="label">FOTO SELEZIONATE</span><strong id="photos">0</strong><small>Solo file scelti da te</small></article>
+</section>
+<section class="panel">
+<div class="panel-title">PROMEMORIA</div>
+<div class="controls"><input id="reminderText" placeholder="Es. Studiare storia"><input id="reminderTime" type="datetime-local"><button id="addReminder">AGGIUNGI</button></div>
+<ul id="reminders"></ul>
+</section>
+<section class="panel">
+<div class="panel-title">ACCESSO GALLERIA</div>
+<p class="hint">Seleziona le foto che vuoi condividere con JARVIS. Il browser non può contare tutta la galleria senza un'app Android con permessi dedicati.</p>
+<input id="photoPicker" type="file" accept="image/*" multiple>
+</section>
+<footer>JARVIS v1.0 · PROTOTIPO LOCALE · PRIVACY FIRST</footer>
+</main></div>
+<script src="app.js"></script>
+</body></html>
